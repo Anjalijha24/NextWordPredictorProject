@@ -1,0 +1,87 @@
+i am going to school
+i am going home
+he is playing football
+she is reading a book
+we are learning java
+this is a test corpus
+i am going to school
+i am going to market
+i am happy today
+she is going to school
+he is a good boy
+i am going to school
+i am going to the market
+i am very happy today
+i am learning java programming
+i am studying artificial intelligence
+i am feeling good
+i am tired but strong
+i am confident about my future
+i am working on a project
+i am reading a good book
+i am writing some code
+i am playing football
+i am watching a movie
+i am cooking dinner
+i am walking to the park
+i am waiting for the bus
+i am thinking about tomorrow
+i am enjoying the weather
+i am traveling to mumbai
+i am listening to music
+
+she is going to school
+she is reading a novel
+she is cooking food
+she is a good student
+she is playing badminton
+she is writing an essay
+she is singing a song
+she is watching television
+she is drawing a picture
+she is practicing dance
+
+he is a good boy
+he is playing cricket
+he is studying hard
+he is preparing for exams
+he is listening to music
+he is running fast
+he is helping his friends
+he is writing notes
+he is watching a match
+he is walking slowly
+
+they are playing football
+they are watching movies
+they are eating food
+they are singing together
+they are working on homework
+they are preparing for competition
+they are studying science
+they are learning english
+they are enjoying the party
+they are traveling by train
+
+we are good friends
+we are learning java
+we are studying together
+we are watching cartoons
+we are going to college
+we are preparing for exams
+we are practicing coding
+we are writing assignments
+we are cooking breakfast
+we are waiting at the station
+
+the cat is sleeping on the bed
+the dog is barking loudly
+the bird is flying high
+the sun is shining brightly
+the moon is glowing in the sky
+the stars are twinkling at night
+the teacher is teaching english
+the students are studying mathematics
+the farmer is working in the field
+the child is playing in the garden
+
